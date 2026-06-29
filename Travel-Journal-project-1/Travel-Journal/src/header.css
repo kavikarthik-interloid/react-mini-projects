@@ -1,0 +1,17 @@
+header{
+    background-color: #f55a5a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px;
+}
+header img{
+    width: 20px;
+    height: 20px;
+}
+header h2{
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+}

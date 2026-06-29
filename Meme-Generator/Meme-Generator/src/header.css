@@ -1,0 +1,15 @@
+header{
+    background: #812DA0;
+    padding: 20px;
+    display:flex;
+    gap: 10px;
+    font-family: system-ui;
+    color: white;
+    align-items: center;
+}
+header img{
+    width: 50px;
+}
+header h4{
+    font-size: 30px;
+}
