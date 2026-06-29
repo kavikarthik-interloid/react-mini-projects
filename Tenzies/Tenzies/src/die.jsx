@@ -1,7 +1,20 @@
+import { memo } from "react";
 
-export default function Die(props){
-    return(
-        <button className="die-button">{props.value}</button>
-    )
-}
+const Die = memo(function Die({ die, hold }) {
+  const styles = {
+    background: die.isHeld ? "#51B5F2" : "white",
+    color: die.isHeld ? "white" : "black",
+  };
 
+  return (
+    <button
+      className="die-button"
+      style={styles}
+      onClick={() => hold(die.id)}
+    >
+      {die.value}
+    </button>
+  );
+});
+
+export default Die;

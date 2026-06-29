@@ -2,6 +2,7 @@ import "./header.css"
 import reactLogo from "./assets/react.svg"
 
 export default function Header(){
+   
     return(
             <header>
                 <div className="header-image">

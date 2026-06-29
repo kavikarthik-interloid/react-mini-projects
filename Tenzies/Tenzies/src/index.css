@@ -1,50 +1,57 @@
 * {
-  margin:0;
+  margin: 0;
   padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #0B2434;
-    padding: 20px;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-div#root{
-    width: 50%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-}
-main{
-  background-color: white;
-  width: 100%;
-  height: 50%;
+  background-color: #0b2434;
+  padding: 20px;
+  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.die-container{
-    background-color: white;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 15px;
-    padding: 30px;
-    height: fit-content;
+div#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
 }
-.die-button{
+main {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-family: system-ui;
+}
+.die-container {
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  overflow: hidden;
+}
+.die-button {
   padding: 20px;
   background-color: white;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  border-radius:10px;
+  border-radius: 10px;
   font-size: 1.5rem;
   font-weight: bold;
-    font-family: system-ui;
 }
-.die-button:active{
-  background-color: greenyellow;
-  color:white;
-  -webkit-text-stroke: 1px black;
+.roll-button {
+  padding: 10px;
+  width: fit-content;
+  height: fit-content;
+  background: rgb(107, 178, 245);
+  color: white;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
